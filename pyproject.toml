@@ -7,7 +7,7 @@ name = "sdgd"
 version = "0.1.0"
 description = "Simulation-free multi-scale local inference for spatial point patterns (SDGD)"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { file = "LICENSE" }
 authors = [
   { name = "Mechack Kabanga Ntolo" },

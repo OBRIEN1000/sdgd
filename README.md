@@ -34,7 +34,7 @@ is refined parabolically. Finite-size corrections (Cornish–Fisher) are analyti
 pip install git+https://github.com/OBRIEN1000/sdgd.git
 ```
 
-Requirements: Python ≥ 3.9, NumPy, SciPy, Shapely ≥ 2.0.
+Requirements: Python ≥ 3.10, NumPy, SciPy, Shapely ≥ 2.0.
 
 ## Usage
 
