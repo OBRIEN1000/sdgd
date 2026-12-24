@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sdgd"
+version = "0.1.0"
+description = "Simulation-free multi-scale local inference for spatial point patterns (SDGD)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Mechack Kabanga Ntolo" },
+  { name = "Henock Mwanza Lubukayi" },
+]
+keywords = ["spatial statistics", "point process", "scale space", "Euler characteristic", "local inference", "Poisson process"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Mathematics",
+  "Operating System :: OS Independent",
+]
+dependencies = ["numpy>=1.22", "scipy>=1.9", "shapely>=2.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+reproduce = ["sympy>=1.10", "rdata>=0.9", "matplotlib>=3.5"]
+
+[project.urls]
+Homepage = "https://github.com/OBRIEN1000/sdgd"
+"First paper" = "https://arxiv.org/abs/2609.16497"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

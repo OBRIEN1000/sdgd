@@ -1,0 +1,3 @@
+carre      n=300 | grille : ordre0 0.020 ordre2 0.023 combine 0.027 | max affine : ordre0 0.023 ordre2 0.053 combine 0.043 | +/-0.025 a 5 % (240s)
+L          n=300 | grille : ordre0 0.020 ordre2 0.013 combine 0.027 | max affine : ordre0 0.023 ordre2 0.033 combine 0.033 | +/-0.025 a 5 % (304s)
+inhomogene n=300 | grille : ordre0 0.027 ordre2 0.013 combine 0.020 | max affine : ordre0 0.027 ordre2 0.040 combine 0.023 | +/-0.025 a 5 % (241s)

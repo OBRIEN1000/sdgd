@@ -1,0 +1,65 @@
+bei                    n= 3604 echelles 21-50 m (6) | max|T|=54.44 seuil=4.67 p_EC=0 echelle du max=25 | L global p=0.01 | quadrats p=0 (12s)
+    sigma=21: max|T|=44.56, zone T>seuil 7.7 %, T<-seuil 3.7 %, points testes 3885
+    sigma=25: max|T|=54.44, zone T>seuil 9.6 %, T<-seuil 4.9 %, points testes 4250
+    sigma=29.7: max|T|=46.73, zone T>seuil 12.3 %, T<-seuil 8.6 %, points testes 2030
+    sigma=35.3: max|T|=35.16, zone T>seuil 15.4 %, T<-seuil 13.2 %, points testes 2044
+    sigma=42: max|T|=29.24, zone T>seuil 19.1 %, T<-seuil 17.7 %, points testes 1152
+    sigma=50: max|T|=26.66, zone T>seuil 20.8 %, T<-seuil 19.3 %, points testes 722
+lansing_all            n= 2251 echelles 0.0376-0.0894 x 924 pieds (6) | max|T|=4.34 seuil=4.56 p_EC=0.12 echelle du max=0.0894 | L global p=0.07 | quadrats p=0.22 (8s)
+    sigma=0.0376: max|T|=3.55, zone T>seuil 0.0 %, T<-seuil 0.0 %, points testes 2393
+    sigma=0.0447: max|T|=3.46, zone T>seuil 0.0 %, T<-seuil 0.0 %, points testes 2681
+    sigma=0.0532: max|T|=3.22, zone T>seuil 0.0 %, T<-seuil 0.0 %, points testes 1284
+    sigma=0.0632: max|T|=3.11, zone T>seuil 0.0 %, T<-seuil 0.0 %, points testes 1292
+    sigma=0.0752: max|T|=4.07, zone T>seuil 0.0 %, T<-seuil 0.0 %, points testes 729
+    sigma=0.0894: max|T|=4.34, zone T>seuil 0.0 %, T<-seuil 0.0 %, points testes 484
+lansing_hickory        n=  703 echelles 0.0673-0.0952 x 924 pieds (3) | max|T|=6.82 seuil=4.19 p_EC=5.9e-08 echelle du max=0.0673 | L global p=0.02 | quadrats p=5.7e-36 (1s)
+    sigma=0.0673: max|T|=6.82, zone T>seuil 4.5 %, T<-seuil 0.4 %, points testes 668
+    sigma=0.08: max|T|=6.62, zone T>seuil 5.0 %, T<-seuil 0.6 %, points testes 818
+    sigma=0.0952: max|T|=6.15, zone T>seuil 6.6 %, T<-seuil 1.0 %, points testes 394
+lansing_maple          n=  514 echelles 0.0787-0.0936 x 924 pieds (2) | max|T|=10.37 seuil=4.04 p_EC=3.2e-21 echelle du max=0.0936 | L global p=0.01 | quadrats p=1.1e-41 (1s)
+    sigma=0.0787: max|T|=8.56, zone T>seuil 1.4 %, T<-seuil 8.2 %, points testes 437
+    sigma=0.0936: max|T|=10.37, zone T>seuil 5.6 %, T<-seuil 9.1 %, points testes 593
+clmfires_all           n= 8488 echelles 5.46-30.9 km (11) | max|T|=103.42 seuil=4.89 p_EC=0 echelle du max=5.46 | L global p=0.01 | quadrats p=0 (59s)
+    sigma=5.46: max|T|=103.42, zone T>seuil 15.6 %, T<-seuil 7.1 %, points testes 9552
+    sigma=6.49: max|T|=41.27, zone T>seuil 14.9 %, T<-seuil 8.3 %, points testes 10305
+    sigma=7.71: max|T|=37.14, zone T>seuil 13.9 %, T<-seuil 8.7 %, points testes 4703
+    sigma=9.17: max|T|=24.77, zone T>seuil 13.5 %, T<-seuil 9.3 %, points testes 4735
+    sigma=10.9: max|T|=21.63, zone T>seuil 13.0 %, T<-seuil 11.4 %, points testes 2660
+    sigma=13: max|T|=20.52, zone T>seuil 15.6 %, T<-seuil 13.8 %, points testes 1700
+    sigma=15.4: max|T|=19.19, zone T>seuil 17.9 %, T<-seuil 16.5 %, points testes 1183
+    sigma=18.3: max|T|=16.43, zone T>seuil 18.8 %, T<-seuil 16.9 %, points testes 881
+    sigma=21.8: max|T|=15.93, zone T>seuil 21.8 %, T<-seuil 13.8 %, points testes 660
+    sigma=25.9: max|T|=20.13, zone T>seuil 24.9 %, T<-seuil 14.5 %, points testes 421
+    sigma=30.9: max|T|=26.93, zone T>seuil 30.4 %, T<-seuil 15.1 %, points testes 358
+clmfires_lightning     n= 1256 echelles 14.2-33.7 km (6) | max|T|=35.16 seuil=4.42 p_EC=1.3e-264 echelle du max=16.9 | L global p=0.01 | quadrats p=0 (7s)
+    sigma=14.2: max|T|=28.51, zone T>seuil 15.3 %, T<-seuil 10.0 %, points testes 1165
+    sigma=16.9: max|T|=35.16, zone T>seuil 15.2 %, T<-seuil 10.0 %, points testes 1433
+    sigma=20.1: max|T|=21.16, zone T>seuil 14.9 %, T<-seuil 13.6 %, points testes 691
+    sigma=23.9: max|T|=18.88, zone T>seuil 18.1 %, T<-seuil 18.1 %, points testes 702
+    sigma=28.4: max|T|=16.88, zone T>seuil 25.8 %, T<-seuil 21.7 %, points testes 391
+    sigma=33.7: max|T|=22.54, zone T>seuil 38.3 %, T<-seuil 26.2 %, points testes 256
+clmfires_intentional   n= 1786 echelles 11.9-33.6 km (7) | max|T|=14.62 seuil=4.52 p_EC=4.4e-43 echelle du max=28.3 | L global p=0.01 | quadrats p=1.4e-187 (9s)
+    sigma=11.9: max|T|=12.58, zone T>seuil 11.3 %, T<-seuil 5.7 %, points testes 1790
+    sigma=14.1: max|T|=14.15, zone T>seuil 12.0 %, T<-seuil 8.5 %, points testes 2081
+    sigma=16.8: max|T|=12.47, zone T>seuil 11.6 %, T<-seuil 8.7 %, points testes 979
+    sigma=20: max|T|=11.88, zone T>seuil 12.4 %, T<-seuil 9.2 %, points testes 994
+    sigma=23.8: max|T|=11.85, zone T>seuil 15.1 %, T<-seuil 7.5 %, points testes 558
+    sigma=28.3: max|T|=14.62, zone T>seuil 12.8 %, T<-seuil 9.5 %, points testes 359
+    sigma=33.6: max|T|=14.45, zone T>seuil 18.9 %, T<-seuil 12.9 %, points testes 249
+nbfires                n= 7108 echelles 14.2-95.7 km (12) | max|T|=31.12 seuil=4.86 p_EC=1.1e-205 echelle du max=47.9 | L global p=0.01 | quadrats p=0 (42s)
+    sigma=14.2: max|T|=12.93, zone T>seuil 5.1 %, T<-seuil 2.2 %, points testes 7931
+    sigma=16.9: max|T|=12.57, zone T>seuil 6.2 %, T<-seuil 3.4 %, points testes 8586
+    sigma=20.1: max|T|=14.19, zone T>seuil 7.7 %, T<-seuil 4.6 %, points testes 3917
+    sigma=23.9: max|T|=15.56, zone T>seuil 10.6 %, T<-seuil 5.7 %, points testes 3939
+    sigma=28.5: max|T|=13.04, zone T>seuil 15.2 %, T<-seuil 7.2 %, points testes 2215
+    sigma=33.8: max|T|=20.55, zone T>seuil 18.6 %, T<-seuil 11.9 %, points testes 1432
+    sigma=40.2: max|T|=27.64, zone T>seuil 22.1 %, T<-seuil 14.9 %, points testes 987
+    sigma=47.9: max|T|=31.12, zone T>seuil 24.2 %, T<-seuil 16.5 %, points testes 732
+    sigma=56.9: max|T|=29.26, zone T>seuil 25.1 %, T<-seuil 17.2 %, points testes 565
+    sigma=67.7: max|T|=23.12, zone T>seuil 26.4 %, T<-seuil 16.2 %, points testes 364
+    sigma=80.5: max|T|=18.37, zone T>seuil 30.1 %, T<-seuil 17.2 %, points testes 296
+    sigma=95.7: max|T|=22.47, zone T>seuil 33.5 %, T<-seuil 17.5 %, points testes 212
+mucosa_all             n=  965 echelles 0.0517-0.0731 unite d'image (3) | max|T|=3.10 seuil=4.28 p_EC=1 echelle du max=0.0517 | L global p=0.01 | quadrats p=8.7e-12 (2s)
+    sigma=0.0517: max|T|=3.10, zone T>seuil 0.0 %, T<-seuil 0.0 %, points testes 970
+    sigma=0.0615: max|T|=2.97, zone T>seuil 0.0 %, T<-seuil 0.0 %, points testes 1122
+    sigma=0.0731: max|T|=2.70, zone T>seuil 0.0 %, T<-seuil 0.0 %, points testes 540

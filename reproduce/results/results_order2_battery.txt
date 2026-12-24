@@ -1,0 +1,8 @@
+csr                            n=40 | CSR : o0 0.00 o2 0.05 | log-lin : o0 0.00 o2 0.07 | log-quad : o0 0.00 o2 0.05 (113s)
+filaments 10 x R=0.06          n=40 | CSR : o0 0.50 o2 1.00 | log-lin : o0 0.53 o2 1.00 | log-quad : o0 0.47 o2 1.00 (112s)
+anneaux 10 x R=0.05            n=40 | CSR : o0 0.05 o2 1.00 | log-lin : o0 0.05 o2 1.00 | log-quad : o0 0.10 o2 1.00 (113s)
+regulier 10 x R=0.07           n=40 | CSR : o0 0.00 o2 0.00 | log-lin : o0 0.00 o2 0.00 | log-quad : o0 0.00 o2 0.00 (114s)
+compression 10 x R=0.06        n=40 | CSR : o0 0.85 o2 1.00 | log-lin : o0 0.82 o2 1.00 | log-quad : o0 0.82 o2 1.00 (116s)
+micro-amas 300 x 10 sd=0.006   n=40 | CSR : o0 1.00 o2 1.00 | log-lin : o0 1.00 o2 1.00 | log-quad : o0 1.00 o2 1.00 (111s)
+gradient exp(2.5x)             n=40 | CSR : o0 1.00 o2 1.00 | log-lin : o0 0.07 o2 0.07 | log-quad : o0 0.07 o2 0.07 (105s)
+marche 2.5 tanh(6(x-1/2))      n=40 | CSR : o0 1.00 o2 0.97 | log-lin : o0 1.00 o2 1.00 | log-quad : o0 1.00 o2 0.47 (113s)

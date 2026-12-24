@@ -1,0 +1,1 @@
+fenetre carre: 200 motifs, 7 echelles, seuil EC moyen 4.64, fausses alertes 0.020 (+/-0.019), p<0.01 : 0.010

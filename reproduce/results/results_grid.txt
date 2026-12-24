@@ -1,0 +1,3 @@
+ordre 0: rejet grille standard 0.042 | grille fine 0.050 | seuil moyen 4.13 | max moyen 3.36 -> 3.41 | corr voisins 0.5 sigma 0.936 | corr echelles voisines 0.985
+ordre 2: rejet grille standard 0.008 | grille fine 0.025 | seuil moyen 4.59 | max moyen 3.77 -> 3.91 | corr voisins 0.5 sigma 0.792 | corr echelles voisines 0.897
+n=120 (1472s)

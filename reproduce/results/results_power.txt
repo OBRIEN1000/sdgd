@@ -1,0 +1,7 @@
+CSR (controle)                                   rejet 5% = 0.046   mediane T = -0.00
+Thomas fort (50 amas x 100, sd 0.02)             rejet 5% = 0.759   mediane T = +3.51
+Thomas faible (500 amas x 10, sd 0.03)           rejet 5% = 0.174   mediane T = +0.11
+Thomas grande echelle (100 amas x 50, sd 0.06)   rejet 5% = 0.191   mediane T = -0.49
+Matern II, inhibition r=0.008                    rejet 5% = 0.003   mediane T = -0.31
+Gradient log-lineaire exp(2x)                    rejet 5% = 0.076   mediane T = +0.02
+Bosse gaussienne large (sd 0.15)                 rejet 5% = 0.075   mediane T = -0.84

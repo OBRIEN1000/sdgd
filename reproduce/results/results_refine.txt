@@ -1,0 +1,3 @@
+ordre 0 : grille 0.030 | affine 0.050
+ordre 2 : grille 0.028 | affine 0.050 | max moyen 3.78 -> 3.91
+n=400 (364s)

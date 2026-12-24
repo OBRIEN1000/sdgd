@@ -1,0 +1,65 @@
+bei                    n= 3604 sigma 21-50 (6) | ordre0 max=26.99 seuil=4.23 p=5.5e-155 a sigma=21 | ordre2 max=29.98 seuil=4.67 p=7.2e-191 a sigma=25 | combine p=1.4e-190 | L p=0.01 quadrats p=0 (3s)
+    sigma=21: ordre0 + 14.4 % / - 37.1 % ; ordre2 + 6.2 % / - 4.4 %
+    sigma=25: ordre0 + 17.3 % / - 38.6 % ; ordre2 + 8.4 % / - 5.8 %
+    sigma=29.7: ordre0 + 19.9 % / - 39.1 % ; ordre2 + 11.0 % / - 10.0 %
+    sigma=35.3: ordre0 + 22.7 % / - 39.6 % ; ordre2 + 14.2 % / - 15.0 %
+    sigma=42: ordre0 + 26.3 % / - 40.6 % ; ordre2 + 18.1 % / - 19.1 %
+    sigma=50: ordre0 + 27.7 % / - 41.3 % ; ordre2 + 19.4 % / - 20.4 %
+lansing_all            n= 2251 sigma 0.0376-0.0894 (6) | ordre0 max=3.90 seuil=4.11 p=0.11 a sigma=0.0532 | ordre2 max=4.06 seuil=4.56 p=0.35 a sigma=0.0894 | combine p=0.21 | L p=0.07 quadrats p=0.22 (2s)
+    sigma=0.0376: ordre0 + 0.0 % / - 0.0 % ; ordre2 + 0.0 % / - 0.0 %
+    sigma=0.0447: ordre0 + 0.0 % / - 0.0 % ; ordre2 + 0.0 % / - 0.0 %
+    sigma=0.0532: ordre0 + 0.0 % / - 0.0 % ; ordre2 + 0.0 % / - 0.0 %
+    sigma=0.0632: ordre0 + 0.0 % / - 0.0 % ; ordre2 + 0.0 % / - 0.0 %
+    sigma=0.0752: ordre0 + 0.0 % / - 0.0 % ; ordre2 + 0.0 % / - 0.0 %
+    sigma=0.0894: ordre0 + 0.0 % / - 0.0 % ; ordre2 + 0.0 % / - 0.0 %
+lansing_hickory        n=  703 sigma 0.0673-0.0952 (3) | ordre0 max=7.21 seuil=3.76 p=7e-10 a sigma=0.0952 | ordre2 max=5.67 seuil=4.19 p=5.7e-05 a sigma=0.08 | combine p=1.4e-09 | L p=0.02 quadrats p=5.7e-36 (0s)
+    sigma=0.0673: ordre0 + 9.0 % / - 16.3 % ; ordre2 + 2.4 % / - 0.6 %
+    sigma=0.08: ordre0 + 11.5 % / - 22.0 % ; ordre2 + 3.7 % / - 1.1 %
+    sigma=0.0952: ordre0 + 13.2 % / - 24.1 % ; ordre2 + 3.6 % / - 1.8 %
+lansing_maple          n=  514 sigma 0.0787-0.0936 (2) | ordre0 max=7.18 seuil=3.64 p=5e-10 a sigma=0.0936 | ordre2 max=12.40 seuil=4.04 p=3.7e-31 a sigma=0.0936 | combine p=7.4e-31 | L p=0.01 quadrats p=1.1e-41 (0s)
+    sigma=0.0787: ordre0 + 16.5 % / - 16.7 % ; ordre2 + 0.5 % / - 9.2 %
+    sigma=0.0936: ordre0 + 17.2 % / - 21.8 % ; ordre2 + 4.4 % / - 9.9 %
+clmfires_all           n= 8488 sigma 5.46-30.9 (11) | ordre0 max=25.29 seuil=4.46 p=3.2e-135 a sigma=5.46 | ordre2 max=52.83 seuil=4.89 p=0 a sigma=5.46 | combine p=0 | L p=0.01 quadrats p=0 (15s)
+    sigma=5.46: ordre0 + 11.9 % / - 22.1 % ; ordre2 + 12.9 % / - 8.5 %
+    sigma=6.49: ordre0 + 13.7 % / - 25.2 % ; ordre2 + 12.8 % / - 9.6 %
+    sigma=7.71: ordre0 + 15.0 % / - 27.4 % ; ordre2 + 11.8 % / - 10.0 %
+    sigma=9.17: ordre0 + 16.3 % / - 30.2 % ; ordre2 + 11.7 % / - 10.7 %
+    sigma=10.9: ordre0 + 18.3 % / - 32.4 % ; ordre2 + 11.9 % / - 12.6 %
+    sigma=13: ordre0 + 20.1 % / - 34.5 % ; ordre2 + 14.8 % / - 14.8 %
+    sigma=15.4: ordre0 + 21.8 % / - 36.5 % ; ordre2 + 16.9 % / - 17.4 %
+    sigma=18.3: ordre0 + 23.2 % / - 38.4 % ; ordre2 + 17.9 % / - 17.6 %
+    sigma=21.8: ordre0 + 24.2 % / - 40.3 % ; ordre2 + 21.2 % / - 15.9 %
+    sigma=25.9: ordre0 + 25.2 % / - 43.0 % ; ordre2 + 24.5 % / - 14.7 %
+    sigma=30.9: ordre0 + 26.8 % / - 44.4 % ; ordre2 + 29.9 % / - 15.9 %
+clmfires_lightning     n= 1256 sigma 14.2-33.7 (6) | ordre0 max=21.04 seuil=3.97 p=1.4e-93 a sigma=33.7 | ordre2 max=20.49 seuil=4.42 p=9.5e-88 a sigma=16.9 | combine p=2.8e-93 | L p=0.01 quadrats p=0 (1s)
+    sigma=14.2: ordre0 + 19.0 % / - 56.7 % ; ordre2 + 13.4 % / - 10.9 %
+    sigma=16.9: ordre0 + 21.1 % / - 55.3 % ; ordre2 + 12.4 % / - 11.6 %
+    sigma=20.1: ordre0 + 21.9 % / - 55.4 % ; ordre2 + 12.9 % / - 15.5 %
+    sigma=23.9: ordre0 + 24.1 % / - 56.3 % ; ordre2 + 16.8 % / - 19.8 %
+    sigma=28.4: ordre0 + 26.1 % / - 55.5 % ; ordre2 + 24.3 % / - 23.3 %
+    sigma=33.7: ordre0 + 27.3 % / - 54.3 % ; ordre2 + 37.5 % / - 26.6 %
+clmfires_intentional   n= 1786 sigma 11.9-33.6 (7) | ordre0 max=16.74 seuil=4.06 p=3e-58 a sigma=11.9 | ordre2 max=12.50 seuil=4.52 p=9.9e-31 a sigma=16.8 | combine p=5.9e-58 | L p=0.01 quadrats p=1.4e-187 (2s)
+    sigma=11.9: ordre0 + 15.3 % / - 24.0 % ; ordre2 + 8.9 % / - 6.8 %
+    sigma=14.1: ordre0 + 17.5 % / - 29.9 % ; ordre2 + 9.9 % / - 9.7 %
+    sigma=16.8: ordre0 + 20.2 % / - 33.5 % ; ordre2 + 9.3 % / - 10.5 %
+    sigma=20: ordre0 + 21.8 % / - 37.0 % ; ordre2 + 10.9 % / - 10.8 %
+    sigma=23.8: ordre0 + 24.0 % / - 41.2 % ; ordre2 + 12.4 % / - 8.4 %
+    sigma=28.3: ordre0 + 28.4 % / - 42.6 % ; ordre2 + 11.4 % / - 11.1 %
+    sigma=33.6: ordre0 + 32.9 % / - 44.6 % ; ordre2 + 17.7 % / - 12.9 %
+nbfires                n= 7108 sigma 14.2-95.7 (12) | ordre0 max=23.25 seuil=4.42 p=6.6e-114 a sigma=95.7 | ordre2 max=24.04 seuil=4.86 p=4.8e-121 a sigma=47.9 | combine p=9.5e-121 | L p=0.01 quadrats p=0 (16s)
+    sigma=14.2: ordre0 + 11.3 % / - 24.1 % ; ordre2 + 3.4 % / - 3.0 %
+    sigma=16.9: ordre0 + 13.9 % / - 28.1 % ; ordre2 + 4.3 % / - 4.2 %
+    sigma=20.1: ordre0 + 16.0 % / - 31.3 % ; ordre2 + 5.6 % / - 5.5 %
+    sigma=23.9: ordre0 + 17.8 % / - 34.4 % ; ordre2 + 8.9 % / - 7.0 %
+    sigma=28.5: ordre0 + 19.7 % / - 36.3 % ; ordre2 + 13.6 % / - 7.9 %
+    sigma=33.8: ordre0 + 21.6 % / - 37.7 % ; ordre2 + 16.9 % / - 12.4 %
+    sigma=40.2: ordre0 + 22.7 % / - 37.6 % ; ordre2 + 21.6 % / - 15.9 %
+    sigma=47.9: ordre0 + 24.5 % / - 37.7 % ; ordre2 + 23.5 % / - 17.6 %
+    sigma=56.9: ordre0 + 26.4 % / - 38.4 % ; ordre2 + 23.9 % / - 17.3 %
+    sigma=67.7: ordre0 + 24.2 % / - 40.4 % ; ordre2 + 25.5 % / - 16.8 %
+    sigma=80.5: ordre0 + 26.4 % / - 38.9 % ; ordre2 + 29.7 % / - 17.6 %
+    sigma=95.7: ordre0 + 26.9 % / - 39.2 % ; ordre2 + 33.0 % / - 17.5 %
+mucosa_all             n=  965 sigma 0.0517-0.0731 (3) | ordre0 max=5.62 seuil=3.85 p=1.8e-05 a sigma=0.0731 | ordre2 max=3.22 seuil=4.28 p=1 a sigma=0.0517 | combine p=3.7e-05 | L p=0.01 quadrats p=8.7e-12 (0s)
+    sigma=0.0517: ordre0 + 3.5 % / - 0.0 % ; ordre2 + 0.0 % / - 0.0 %
+    sigma=0.0615: ordre0 + 4.4 % / - 0.4 % ; ordre2 + 0.0 % / - 0.0 %
+    sigma=0.0731: ordre0 + 6.1 % / - 1.1 % ; ordre2 + 0.0 % / - 0.0 %

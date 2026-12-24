@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "sdgd: simulation-free multi-scale local inference for spatial point patterns"
+version: 0.1.0
+authors:
+  - family-names: "Kabanga Ntolo"
+    given-names: "Mechack"
+  - family-names: "Mwanza Lubukayi"
+    given-names: "Henock"
+repository-code: "https://github.com/OBRIEN1000/sdgd"
+license: MIT
+references:
+  - type: article
+    title: "Locally calibrated and mesh-free inference for spatial point distributions: closed-form null, contamination law, and detectability threshold"
+    authors:
+      - family-names: "Mwanza Lubukayi"
+        given-names: "Henock"
+      - family-names: "Kabanga Ntolo"
+        given-names: "Mechack"
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2609.16497"

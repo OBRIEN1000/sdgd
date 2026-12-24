@@ -1,0 +1,4 @@
+filaments 10 x R=0.06    n=40 | L global 1.00 | quadrats 0.35 (28s)
+anneaux 10 x R=0.05      n=40 | L global 0.03 | quadrats 0.07 (30s)
+filaments 4 x R=0.06     n=40 | L global 0.20 | quadrats 0.07 | SDGD CSR o0 0.15 o2 0.97 (67s)
+anneaux 4 x R=0.05       n=40 | L global 0.07 | quadrats 0.00 | SDGD CSR o0 0.05 o2 1.00 (70s)

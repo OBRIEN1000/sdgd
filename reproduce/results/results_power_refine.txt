@@ -1,0 +1,3 @@
+spots:3:20:0.015   n=60 | ordre0 0.900 ordre2 0.350 combine 0.850 (50s)
+spots:3:50:0.05    n=60 | ordre0 0.933 ordre2 0.433 combine 0.883 (52s)
+spots:12:10:0.02   n=60 | ordre0 0.450 ordre2 0.183 combine 0.333 (52s)

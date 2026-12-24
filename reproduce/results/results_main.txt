@@ -1,0 +1,21 @@
+== Constantes : formule fermee (non tronque) vs numerique (tau=3) ==
+d=2 rho=3162 N_S=35.8: corr ferme=0.2160 num(tau=50)=0.2160 num(tau=3)=0.1892 | sZ ferme=0.0581 num50=0.0581 num3=0.0593 | beta ferme=0.00311 num50=0.00313 num3=0.00383
+d=3 rho=20000 N_S=57.0: corr ferme=0.1673 num(tau=50)=0.1673 num(tau=3)=0.1369 | sZ ferme=0.0422 num50=0.0422 num3=0.0429 | beta ferme=0.00176 num50=0.00177 num3=0.00258
+
+== Monte Carlo sous CSR : T doit etre ~ N(0,1), rejet ~ 0.05 ==
+d=2 rho=  3162 mode=fixed centre=True  n=50000 moy=+0.000 et=1.014 asym=+0.09 rejet5%=0.054 [0.052,0.056] (13s)
+d=2 rho=  3162 mode=loo   centre=True  n=50000 moy=+0.006 et=1.018 asym=+0.07 rejet5%=0.055 [0.053,0.057] (13s)
+d=2 rho=  3162 mode=self  centre=True  n=50000 moy=+0.425 et=0.990 asym=+0.11 rejet5%=0.069 [0.067,0.072] (11s)
+d=2 rho=  3162 mode=fixed centre=False n=50000 moy=-0.006 et=1.017 asym=+0.07 rejet5%=0.054 [0.052,0.056] (12s)
+d=2 rho=  7943 mode=fixed centre=True  n=50000 moy=+0.006 et=1.009 asym=+0.03 rejet5%=0.052 [0.050,0.053] (23s)
+d=2 rho=  7943 mode=loo   centre=True  n=50000 moy=+0.009 et=1.011 asym=+0.04 rejet5%=0.052 [0.050,0.054] (22s)
+d=2 rho=  7943 mode=self  centre=True  n=50000 moy=+0.267 et=0.992 asym=+0.04 rejet5%=0.057 [0.055,0.059] (22s)
+d=2 rho=  7943 mode=fixed centre=False n=50000 moy=-0.005 et=1.000 asym=+0.04 rejet5%=0.050 [0.048,0.052] (21s)
+d=2 rho=  1000 mode=fixed centre=True  n=50000 moy=+0.016 et=1.068 asym=+0.16 rejet5%=0.066 [0.063,0.068] (5s)
+d=2 rho=  1000 mode=loo   centre=True  n=50000 moy=+0.022 et=1.076 asym=+0.16 rejet5%=0.068 [0.066,0.070] (5s)
+d=2 rho=  1000 mode=self  centre=True  n=50000 moy=+0.730 et=0.977 asym=+0.34 rejet5%=0.106 [0.103,0.109] (5s)
+d=2 rho=  1000 mode=fixed centre=False n=50000 moy=-0.011 et=1.038 asym=+0.10 rejet5%=0.059 [0.057,0.061] (4s)
+d=3 rho= 20000 mode=fixed centre=True  n=12500 moy=+0.008 et=1.008 asym=+0.00 rejet5%=0.054 [0.050,0.058] (13s)
+d=3 rho= 20000 mode=loo   centre=True  n=12500 moy=+0.001 et=1.013 asym=+0.04 rejet5%=0.053 [0.049,0.057] (16s)
+d=3 rho= 20000 mode=self  centre=True  n=12500 moy=+0.588 et=0.964 asym=+0.07 rejet5%=0.084 [0.079,0.089] (15s)
+d=3 rho= 20000 mode=fixed centre=False n=12500 moy=-0.019 et=1.005 asym=+0.03 rejet5%=0.052 [0.048,0.056] (15s)

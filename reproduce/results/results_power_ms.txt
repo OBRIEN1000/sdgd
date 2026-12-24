@@ -1,0 +1,4 @@
+csr                n=200 | multi-echelle 0.040 (+/-0.027) | petite echelle 0.020 | grande echelle 0.010 | L global 0.060 | quadrats 0.055 | 7 echelles (346s)
+spots:3:20:0.015   n=100 | multi-echelle 0.270 (+/-0.087) | petite echelle 0.060 | grande echelle 0.300 | L global 0.160 | quadrats 0.440 | 7 echelles (192s)
+spots:3:50:0.05    n=100 | multi-echelle 0.300 (+/-0.090) | petite echelle 0.030 | grande echelle 0.730 | L global 0.650 | quadrats 0.960 | 7 echelles (177s)
+spots:12:10:0.02   n=100 | multi-echelle 0.170 (+/-0.074) | petite echelle 0.070 | grande echelle 0.230 | L global 0.320 | quadrats 0.390 | 7 echelles (182s)

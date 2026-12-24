@@ -1,0 +1,6 @@
+motifs=300 cote=0.46 lambda2=2203 (sd(dT/dx)=46.9, longueur de correlation ~ 0.0213)
+seuil EC bilateral 5% : t=4.136
+t=4.14  EC predit=0.050  observe=0.053 +/- 0.025
+t=3.50  EC predit=0.484  observe=0.333 +/- 0.053
+t=4.00  EC predit=0.084  observe=0.087 +/- 0.032
+Bonferroni naif sur la grille donnerait t = 4.36

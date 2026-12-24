@@ -1,0 +1,1 @@
+carre      n=300 | (constantes analytiques + courbure de L1, sans bord exact) max affine : ordre0 0.023 ordre2 0.050 combine 0.043 (memes graines 501000+)

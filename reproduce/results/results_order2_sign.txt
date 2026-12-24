@@ -1,0 +1,3 @@
+line     T2 aux centres : moyenne +1.97, mediane +1.88 | depassements + 29 / - 0
+ring     T2 aux centres : moyenne -1.98, mediane -1.95 | depassements + 0 / - 38
+squeeze  T2 aux centres : moyenne +2.73, mediane +2.61 | depassements + 108 / - 0

@@ -1,0 +1,4 @@
+null               n=200 | K inhomogene reajustee (39 sim.) rejet 0.050 | p moyen 0.38 (733s)
+spots:3:20:0.015   n= 60 | K inhomogene reajustee (39 sim.) rejet 0.183 | p moyen 0.37 (221s)
+spots:3:50:0.05    n= 60 | K inhomogene reajustee (39 sim.) rejet 0.383 | p moyen 0.20 (240s)
+spots:12:10:0.02   n= 60 | K inhomogene reajustee (39 sim.) rejet 0.150 | p moyen 0.36 (213s)

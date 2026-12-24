@@ -1,0 +1,2 @@
+CSR carre  n=300 | intensite constante estimee + correction de variance + max affine : ordre0 0.030 ordre2 0.053 combine 0.043 (236s)
+CSR L      n=300 | intensite constante estimee + correction de variance + max affine : ordre0 0.033 ordre2 0.033 combine 0.033 (300s)

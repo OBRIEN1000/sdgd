@@ -1,0 +1,1 @@
+fenetre L: 300 motifs, 8 echelles, seuil EC moyen 4.66, fausses alertes 0.020 (+/-0.016), p<0.01 : 0.000

@@ -1,0 +1,8 @@
+ordre 2: variance (controle) 0.996 ; au bord 0.654
+  L (interieure seule) = [1.0, np.float64(615.5), np.float64(9640.3), np.float64(16433.4)]
+  L (bord exact) = [1.0, np.float64(718.3), np.float64(9571.0), np.float64(15946.9)]
+ordre 2, 60 champs, fenetre 384x384, sigma 4.0-10.0
+  t=1.0: observe   438.80 +/-  2.21 | interieure seule   430.83 | bord exact   438.09
+  t=2.0: observe   338.07 +/-  1.73 | interieure seule   347.96 | bord exact   343.98
+  t=3.0: observe    56.27 +/-  0.90 | interieure seule    58.48 | bord exact    57.42
+  t=3.5: observe    13.95 +/-  0.46 | interieure seule    15.14 | bord exact    14.84

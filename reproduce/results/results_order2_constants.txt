@@ -1,0 +1,6 @@
+analytique : a = 1.525, b = 0.807
+N_S=  30 : moyenne +0.0021 | Var 1.0503 -> a_hat = 1.51 (analytique 1.52) | asym +0.1507 -> b_hat = 0.83 (analytique 0.81)
+N_S=  60 : moyenne +0.0017 | Var 1.0145 -> a_hat = 0.87 (analytique 1.52) | asym +0.1179 -> b_hat = 0.91 (analytique 0.81)
+N_S= 120 : moyenne +0.0048 | Var 0.9978 -> a_hat = -0.26 (analytique 1.52) | asym +0.0879 -> b_hat = 0.96 (analytique 0.81)
+N_S= 240 : moyenne -0.0009 | Var 1.0054 -> a_hat = 1.31 (analytique 1.52) | asym +0.0594 -> b_hat = 0.92 (analytique 0.81)
+N_S= 480 : moyenne -0.0014 | Var 0.9974 -> a_hat = -1.24 (analytique 1.52) | asym +0.0427 -> b_hat = 0.93 (analytique 0.81)

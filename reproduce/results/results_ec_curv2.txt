@@ -1,0 +1,8 @@
+ordre 2: variance du champ (controle) 0.979
+  L = [1.0, 182.9, 10039.3, 17127.0] (sans courbure)
+  L = [1.0, 637.6, 10039.3, 17127.0] (avec courbure)
+ordre 2, 80 champs, fenetre 392x392 pixels, sigma 4.0-10.0
+  t=1.0: E chi observe   452.48 +/-  1.83 | formule sans courbure   404.44 | avec courbure   448.33
+  t=2.0: E chi observe   359.66 +/-  1.49 | formule sans courbure   352.64 | avec courbure   362.43
+  t=3.0: E chi observe    58.45 +/-  0.73 | formule sans courbure    60.12 | avec courbure    60.93
+  t=3.5: E chi observe    14.56 +/-  0.39 | formule sans courbure    15.62 | avec courbure    15.78

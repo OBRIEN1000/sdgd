@@ -1,0 +1,4 @@
+csr                n=150 | ordre 0 (comptage) 0.047 | ordre 2 (contraste) 0.040 | combine 0.047 (137s)
+spots:3:20:0.015   n= 60 | ordre 0 (comptage) 0.950 | ordre 2 (contraste) 0.267 | combine 0.850 (54s)
+spots:3:50:0.05    n= 60 | ordre 0 (comptage) 0.967 | ordre 2 (contraste) 0.300 | combine 0.967 (55s)
+spots:12:10:0.02   n= 60 | ordre 0 (comptage) 0.533 | ordre 2 (contraste) 0.117 | combine 0.450 (56s)

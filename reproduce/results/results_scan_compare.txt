@@ -1,0 +1,8 @@
+[csr] CSR (taille)                         n=200 | SDGD EC+affine : o0 0.015 o2 0.040 comb 0.025 | SDGD DLM : o0 0.015 o2 0.025 | Kulldorff 0.060 (276s)
+[csr] 4 anneaux R=0.05                     n= 40 | SDGD EC+affine : o0 0.025 o2 0.975 comb 0.950 | SDGD DLM : o0 0.025 o2 0.925 | Kulldorff 0.500 (60s)
+[csr] 4 filaments R=0.06                   n= 40 | SDGD EC+affine : o0 0.300 o2 1.000 comb 1.000 | SDGD DLM : o0 0.250 o2 0.975 | Kulldorff 0.675 (61s)
+[csr] 3 amas de 50 pts, sd 0.05            n= 40 | SDGD EC+affine : o0 1.000 o2 0.350 comb 1.000 | SDGD DLM : o0 1.000 o2 0.325 | Kulldorff 0.950 (64s)
+[inh] tendance seule (taille)              n=200 | SDGD EC+affine : o0 0.040 o2 0.065 comb 0.035 | SDGD DLM : o0 0.025 o2 0.055 | Kulldorff 0.060 (299s)
+[inh] tendance + 3 amas de 20, sd 0.015    n= 40 | SDGD EC+affine : o0 0.875 o2 0.425 comb 0.750 | SDGD DLM : o0 0.900 o2 0.450 | Kulldorff 0.550 (67s)
+[inh] tendance + 3 amas de 50, sd 0.05     n= 40 | SDGD EC+affine : o0 0.900 o2 0.325 comb 0.875 | SDGD DLM : o0 0.875 o2 0.325 | Kulldorff 0.575 (68s)
+[inh] tendance + 12 amas de 10, sd 0.02    n= 40 | SDGD EC+affine : o0 0.450 o2 0.175 comb 0.350 | SDGD DLM : o0 0.425 o2 0.150 | Kulldorff 0.200 (65s)

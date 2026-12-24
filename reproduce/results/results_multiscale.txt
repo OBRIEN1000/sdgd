@@ -1,0 +1,1 @@
+csr                n= 300 | multi-echelle 0.143 (+/-0.040) | petite echelle 0.140 | grande echelle 0.037 | L global 0.067 | quadrats 0.053 | seuil EC 4.80, 8 echelles [0.034, 0.115] (952s)

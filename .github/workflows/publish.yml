@@ -1,0 +1,21 @@
+# Publishes to PyPI when a GitHub release is published. Requires a "trusted publisher"
+# configured for this repository on pypi.org (project "sdgd", workflow "publish.yml",
+# environment "pypi"). Nothing is published until that is set up and a release is created.
+name: publish
+on:
+  release:
+    types: [published]
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install build
+      - run: python -m build
+      - uses: pypa/gh-action-pypi-publish@release/v1

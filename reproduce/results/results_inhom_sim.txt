@@ -1,0 +1,4 @@
+null               n=150 | INHOMOGENE ordre0 0.033 ordre2 0.013 combine 0.007 | CSR ordre0 1.000 ordre2 0.933 | K inhom 0.000 | quadrats inhom 0.127 (444s)
+spots:3:20:0.015   n= 60 | INHOMOGENE ordre0 0.900 ordre2 0.267 combine 0.817 | CSR ordre0 1.000 ordre2 0.967 | K inhom 0.000 | quadrats inhom 0.667 (151s)
+spots:3:50:0.05    n= 60 | INHOMOGENE ordre0 0.917 ordre2 0.317 combine 0.883 | CSR ordre0 1.000 ordre2 1.000 | K inhom 0.050 | quadrats inhom 0.867 (163s)
+spots:12:10:0.02   n= 60 | INHOMOGENE ordre0 0.367 ordre2 0.117 combine 0.300 | CSR ordre0 1.000 ordre2 0.983 | K inhom 0.000 | quadrats inhom 0.550 (150s)
