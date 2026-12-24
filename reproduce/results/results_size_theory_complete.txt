@@ -1,11 +1,3 @@
-/home/user/sdgd/sdgd_edge.py:67: RuntimeWarning: invalid value encountered in subtract
-  return dict(m0=m0, m1x=m1x, m1y=m1y, m2=m2, V=m2 - m1x ** 2 - m1y ** 2, E=E)
-/home/user/sdgd/sdgd_edge.py:67: RuntimeWarning: invalid value encountered in subtract
-  return dict(m0=m0, m1x=m1x, m1y=m1y, m2=m2, V=m2 - m1x ** 2 - m1y ** 2, E=E)
-/home/user/sdgd/sdgd_edge.py:67: RuntimeWarning: invalid value encountered in subtract
-  return dict(m0=m0, m1x=m1x, m1y=m1y, m2=m2, V=m2 - m1x ** 2 - m1y ** 2, E=E)
-/home/user/sdgd/sdgd_edge.py:67: RuntimeWarning: invalid value encountered in subtract
-  return dict(m0=m0, m1x=m1x, m1y=m1y, m2=m2, V=m2 - m1x ** 2 - m1y ** 2, E=E)
 carre      n=300 | grille : ordre0 0.020 ordre2 0.027 combine 0.030 | max affine : ordre0 0.027 ordre2 0.063 combine 0.043 | +/-0.025 a 5 % (314s)
 L          n=300 | grille : ordre0 0.020 ordre2 0.017 combine 0.027 | max affine : ordre0 0.027 ordre2 0.037 combine 0.037 | +/-0.025 a 5 % (389s)
 inhomogene n=300 | grille : ordre0 0.027 ordre2 0.020 combine 0.020 | max affine : ordre0 0.037 ordre2 0.043 combine 0.030 | +/-0.025 a 5 % (277s)
