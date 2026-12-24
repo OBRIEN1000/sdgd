@@ -41,7 +41,9 @@ The `.rda` files are read with the Python package `rdata`.
 | §5.7 (what order 2 sees; scan statistics) | `order2_battery.py`, `order2_vs_global.py`, `order2_sign.py`, `scan_compare.py` | `results_order2_*.txt`, `results_scan_compare.txt` |
 | §5.8 (diagnostics) | `diag_edge.py`, `diag_grid.py`, `diag_tail.py`, `diag_refine.py`, `diag_inhom.py`, `test_edge.py` | `results_grid.txt`, `results_refine.txt` |
 | §6.2 (applications, CSR null) | `apply_real.py`, `apply_real2.py`, `figures_real.py` | `results_real*.txt/json`, `fig_applications_v2.png` |
+| §8.2 of the LaTeX version (applications under CSR, complete theory, English figure) | `apply_real2_en.py` | `results_real2_en.txt/json` |
 | §6.3 (applications, inhomogeneous null) | `apply_inhom.py` | `results_inhom_real_v2.txt/json`, `fig_inhom_v2.png` |
+| §8.3 of the LaTeX version (applications under the inhomogeneous null, complete theory, English figure) | `apply_inhom_en.py` | `results_inhom_real_en.txt/json` |
 
 Competing methods (L function, quadrats, inhomogeneous K, Kulldorff scan, Worsley's discrete
 local maxima) are in `competitors.py` and `scan_compare.py`. Comments and outputs of the research

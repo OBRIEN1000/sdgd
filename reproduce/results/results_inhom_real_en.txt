@@ -1,0 +1,65 @@
+bei                    n= 3604 [log-quadratique + altitude + pente] | ordre0 max=24.00 affine=24.16 seuil=4.15 p=9.8e-124 a 50 | ordre2 max=19.31 affine=19.67 seuil=4.62 p=3.4e-80 a 50 | combine p=2e-123 | K inhom reajustee p=0.01 | quadrats inhom p=0 (10s)
+    sigma=21: ordre0 + 18.9 % / - 17.0 % ; ordre2 + 1.7 % / - 2.5 %
+    sigma=25: ordre0 + 17.2 % / - 28.6 % ; ordre2 + 4.7 % / - 3.5 %
+    sigma=29.7: ordre0 + 18.2 % / - 37.4 % ; ordre2 + 8.8 % / - 7.6 %
+    sigma=35.3: ordre0 + 20.0 % / - 40.9 % ; ordre2 + 13.7 % / - 13.0 %
+    sigma=42: ordre0 + 22.2 % / - 43.8 % ; ordre2 + 17.8 % / - 17.0 %
+    sigma=50: ordre0 + 25.6 % / - 44.9 % ; ordre2 + 19.9 % / - 19.8 %
+lansing_all            n= 2251 [log-quadratique en coordonnees] | ordre0 max=3.79 affine=3.83 seuil=4.09 p=0.13 a 0.0632 | ordre2 max=4.10 affine=4.14 seuil=4.55 p=0.24 a 0.0894 | combine p=0.26 | K inhom reajustee p=0.14 | quadrats inhom p=0.24 (6s)
+    sigma=0.0376: ordre0 + 0.0 % / - 0.0 % ; ordre2 + 0.0 % / - 0.0 %
+    sigma=0.0447: ordre0 + 0.0 % / - 0.0 % ; ordre2 + 0.0 % / - 0.0 %
+    sigma=0.0532: ordre0 + 0.0 % / - 0.0 % ; ordre2 + 0.0 % / - 0.0 %
+    sigma=0.0632: ordre0 + 0.0 % / - 0.0 % ; ordre2 + 0.0 % / - 0.0 %
+    sigma=0.0752: ordre0 + 0.0 % / - 0.0 % ; ordre2 + 0.0 % / - 0.0 %
+    sigma=0.0894: ordre0 + 0.0 % / - 0.0 % ; ordre2 + 0.0 % / - 0.0 %
+lansing_hickory        n=  703 [log-quadratique en coordonnees] | ordre0 max=5.54 affine=5.63 seuil=3.66 p=9e-06 a 0.0952 | ordre2 max=5.40 affine=5.53 seuil=4.10 p=8.3e-05 a 0.08 | combine p=1.8e-05 | K inhom reajustee p=0.01 | quadrats inhom p=1.2e-08 (2s)
+    sigma=0.0673: ordre0 + 0.0 % / - 4.5 % ; ordre2 + 0.6 % / - 0.6 %
+    sigma=0.08: ordre0 + 0.0 % / - 6.0 % ; ordre2 + 1.3 % / - 0.4 %
+    sigma=0.0952: ordre0 + 0.0 % / - 6.9 % ; ordre2 + 0.6 % / - 1.1 %
+lansing_maple          n=  514 [log-quadratique en coordonnees] | ordre0 max=6.35 affine=6.43 seuil=3.51 p=4.6e-08 a 0.0787 | ordre2 max=6.06 affine=6.06 seuil=3.91 p=1.9e-06 a 0.0936 | combine p=9.3e-08 | K inhom reajustee p=0.01 | quadrats inhom p=1.1e-22 (1s)
+    sigma=0.0787: ordre0 + 10.0 % / - 10.6 % ; ordre2 + 1.8 % / - 1.5 %
+    sigma=0.0936: ordre0 + 11.5 % / - 11.3 % ; ordre2 + 5.8 % / - 3.2 %
+clmfires_all           n= 8488 [log-quadratique en coordonnees] | ordre0 max=30.60 affine=30.65 seuil=4.39 p=2.7e-200 a 6.49 | ordre2 max=28.19 affine=29.77 seuil=4.84 p=6.3e-188 a 5.46 | combine p=5.5e-200 | K inhom reajustee p=0.01 | quadrats inhom p=0 (90s)
+    sigma=5.46: ordre0 + 9.8 % / - 19.0 % ; ordre2 + 13.1 % / - 8.9 %
+    sigma=6.49: ordre0 + 11.9 % / - 21.4 % ; ordre2 + 12.6 % / - 8.7 %
+    sigma=7.71: ordre0 + 14.7 % / - 24.1 % ; ordre2 + 11.3 % / - 9.6 %
+    sigma=9.17: ordre0 + 17.8 % / - 26.1 % ; ordre2 + 11.5 % / - 9.9 %
+    sigma=10.9: ordre0 + 20.5 % / - 27.9 % ; ordre2 + 11.3 % / - 11.9 %
+    sigma=13: ordre0 + 22.7 % / - 31.2 % ; ordre2 + 13.4 % / - 13.8 %
+    sigma=15.4: ordre0 + 25.3 % / - 34.8 % ; ordre2 + 13.9 % / - 15.8 %
+    sigma=18.3: ordre0 + 26.7 % / - 36.7 % ; ordre2 + 16.5 % / - 14.5 %
+    sigma=21.8: ordre0 + 30.5 % / - 36.5 % ; ordre2 + 18.9 % / - 10.8 %
+    sigma=25.9: ordre0 + 31.8 % / - 38.7 % ; ordre2 + 23.5 % / - 13.1 %
+    sigma=30.9: ordre0 + 32.7 % / - 39.4 % ; ordre2 + 31.6 % / - 13.7 %
+clmfires_lightning     n= 1256 [log-quadratique en coordonnees] | ordre0 max=18.14 affine=19.07 seuil=3.79 p=7.7e-77 a 33.7 | ordre2 max=16.86 affine=18.15 seuil=4.24 p=1.3e-68 a 33.7 | combine p=1.5e-76 | K inhom reajustee p=0.01 | quadrats inhom p=1.5e-136 (7s)
+    sigma=14.2: ordre0 + 25.0 % / - 38.7 % ; ordre2 + 9.5 % / - 15.5 %
+    sigma=16.9: ordre0 + 25.5 % / - 43.3 % ; ordre2 + 12.1 % / - 18.9 %
+    sigma=20.1: ordre0 + 25.6 % / - 49.3 % ; ordre2 + 11.6 % / - 22.2 %
+    sigma=23.9: ordre0 + 24.5 % / - 51.1 % ; ordre2 + 18.1 % / - 23.0 %
+    sigma=28.4: ordre0 + 23.8 % / - 46.1 % ; ordre2 + 22.3 % / - 22.9 %
+    sigma=33.7: ordre0 + 22.6 % / - 46.4 % ; ordre2 + 26.0 % / - 24.7 %
+clmfires_intentional   n= 1786 [log-quadratique en coordonnees] | ordre0 max=17.23 affine=17.62 seuil=3.95 p=4.5e-65 a 11.9 | ordre2 max=13.33 affine=13.80 seuil=4.41 p=2.9e-38 a 16.8 | combine p=9e-65 | K inhom reajustee p=0.01 | quadrats inhom p=3.4e-122 (12s)
+    sigma=11.9: ordre0 + 12.7 % / - 15.8 % ; ordre2 + 8.4 % / - 8.4 %
+    sigma=14.1: ordre0 + 13.0 % / - 19.3 % ; ordre2 + 7.4 % / - 11.0 %
+    sigma=16.8: ordre0 + 13.0 % / - 20.6 % ; ordre2 + 6.9 % / - 10.5 %
+    sigma=20: ordre0 + 13.6 % / - 22.8 % ; ordre2 + 9.1 % / - 7.7 %
+    sigma=23.8: ordre0 + 15.1 % / - 23.8 % ; ordre2 + 11.1 % / - 6.3 %
+    sigma=28.3: ordre0 + 16.9 % / - 25.7 % ; ordre2 + 14.1 % / - 5.1 %
+    sigma=33.6: ordre0 + 15.4 % / - 27.5 % ; ordre2 + 19.8 % / - 6.9 %
+nbfires                n= 7108 [log-quadratique en coordonnees] | ordre0 max=19.12 affine=19.49 seuil=4.36 p=3e-79 a 95.7 | ordre2 max=16.98 affine=18.00 seuil=4.81 p=2.7e-66 a 47.9 | combine p=6.1e-79 | K inhom reajustee p=0.01 | quadrats inhom p=5.1e-280 (66s)
+    sigma=14.2: ordre0 + 12.1 % / - 16.3 % ; ordre2 + 3.2 % / - 2.7 %
+    sigma=16.9: ordre0 + 13.0 % / - 22.0 % ; ordre2 + 4.7 % / - 4.0 %
+    sigma=20.1: ordre0 + 14.8 % / - 25.3 % ; ordre2 + 6.0 % / - 5.6 %
+    sigma=23.9: ordre0 + 16.6 % / - 28.3 % ; ordre2 + 8.2 % / - 7.1 %
+    sigma=28.5: ordre0 + 17.5 % / - 29.7 % ; ordre2 + 12.1 % / - 8.7 %
+    sigma=33.8: ordre0 + 18.8 % / - 31.1 % ; ordre2 + 15.0 % / - 12.6 %
+    sigma=40.2: ordre0 + 19.3 % / - 31.8 % ; ordre2 + 19.5 % / - 16.2 %
+    sigma=47.9: ordre0 + 21.1 % / - 32.0 % ; ordre2 + 21.8 % / - 17.4 %
+    sigma=56.9: ordre0 + 22.6 % / - 32.9 % ; ordre2 + 21.7 % / - 17.8 %
+    sigma=67.7: ordre0 + 22.8 % / - 31.6 % ; ordre2 + 23.4 % / - 18.1 %
+    sigma=80.5: ordre0 + 21.6 % / - 31.8 % ; ordre2 + 24.0 % / - 19.9 %
+    sigma=95.7: ordre0 + 20.3 % / - 31.1 % ; ordre2 + 26.9 % / - 21.2 %
+mucosa_all             n=  965 [log-quadratique en coordonnees] | ordre0 max=3.97 affine=4.06 seuil=3.78 p=0.018 a 0.0517 | ordre2 max=3.23 affine=3.30 seuil=4.21 p=1 a 0.0615 | combine p=0.037 | K inhom reajustee p=0.05 | quadrats inhom p=0.012 (2s)
+    sigma=0.0517: ordre0 + 0.5 % / - 0.0 % ; ordre2 + 0.0 % / - 0.0 %
+    sigma=0.0615: ordre0 + 0.4 % / - 0.0 % ; ordre2 + 0.0 % / - 0.0 %
+    sigma=0.0731: ordre0 + 0.2 % / - 0.0 % ; ordre2 + 0.0 % / - 0.0 %

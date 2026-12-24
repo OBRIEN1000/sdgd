@@ -6,7 +6,7 @@ point pattern, simultaneously over positions and scales, without Monte Carlo sim
 It is the reference implementation of
 
 > M. Kabanga Ntolo and H. Mwanza Lubukayi, *SDGD II: simulation-free multi-scale local inference
-> for point patterns* (working paper, 2026), a sequel to
+> for point patterns* (2026), a sequel to
 > H. Mwanza Lubukayi and M. Kabanga Ntolo, *Locally calibrated and mesh-free inference for spatial
 > point distributions: closed-form null, contamination law, and detectability threshold*,
 > [arXiv:2609.16497](https://arxiv.org/abs/2609.16497).
@@ -31,8 +31,11 @@ is refined parabolically. Finite-size corrections (Cornish–Fisher) are analyti
 ## Installation
 
 ```bash
-pip install git+https://github.com/OBRIEN1000/sdgd.git
+pip install sdgd
 ```
+
+The package is on the Python Package Index: <https://pypi.org/project/sdgd/>. For the development
+version, use `pip install git+https://github.com/OBRIEN1000/sdgd.git`.
 
 Requirements: Python ≥ 3.10, NumPy, SciPy, Shapely ≥ 2.0.
 

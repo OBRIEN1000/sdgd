@@ -2,7 +2,7 @@
 
 Reference implementation of
   M. Kabanga Ntolo and H. Mwanza Lubukayi, "SDGD II: simulation-free multi-scale local inference
-  for point patterns" (working paper, 2026), a sequel to arXiv:2609.16497.
+  for point patterns" (2026), a sequel to arXiv:2609.16497.
 
 >>> import sdgd
 >>> pts = sdgd.simulate_poisson((0, 0, 1, 1), 1000, rng=1)
